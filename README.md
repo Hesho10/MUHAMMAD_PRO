@@ -51,3 +51,8 @@ titanic-visualization/
 ## Tools
 
 Python, pandas, matplotlib
+
+## Next steps
+
+- Repeat the analysis in Tableau or Power BI
+- Add a chart for fare vs survival
